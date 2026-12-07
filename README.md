@@ -7,7 +7,8 @@ Read and publish news posts, read channels, users and comments, and start workfl
 Staffbase outbound webhooks.
 
 Built and maintained by [JASP](https://www.jasp.eu), a Staffbase partner that builds
-intranet apps and integrations.
+intranet apps and integrations. Walkthrough with example workflows:
+[Automate Staffbase with n8n](https://www.jasp.eu/en/magazine/automate-staffbase-with-n8n/).
 
 > Status: on npm as `n8n-nodes-staffbase`, not yet verified by n8n. Self-hosted n8n only
 > until verification.
