@@ -51,6 +51,8 @@ jobs:
     # GitHub-hosted on purpose: npm trusted publishing and provenance reject
     # self-hosted runners (decisions.md, 2026-11-12).
     runs-on: ubuntu-latest
+    # Issue default for publish, no runs yet (12/2026)
+    timeout-minutes: 20
 
     permissions:
       # Required to mint an OIDC token for npm provenance attestation.
