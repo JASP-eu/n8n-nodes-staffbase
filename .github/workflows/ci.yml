@@ -15,6 +15,8 @@ jobs:
   build:
     # GitHub-hosted on purpose: public repo, no minute budget (decisions.md, 2026-11-12).
     runs-on: ubuntu-latest
+    # ~3x p95 (2m, 12/2026), min 10
+    timeout-minutes: 10
 
     steps:
       - uses: actions/checkout@v4
